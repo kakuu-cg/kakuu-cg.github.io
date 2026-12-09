@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>KAKUU — 3D Product CG Studio, Japan</title>
+<meta name="description" content="KAKUU is a 3D product CG studio from Japan. Product CG made with Blender × AI — every part modeled one by one.">
+<meta name="theme-color" content="#ffffff">
+<link rel="canonical" href="https://kakuu-cg.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="KAKUU">
+<meta property="og:title" content="KAKUU — 3D Product CG Studio, Japan">
+<meta property="og:description" content="Product CG made with Blender × AI. Every part, modeled one by one.">
+<meta property="og:url" content="https://kakuu-cg.github.io/">
+<meta property="og:image" content="https://kakuu-cg.github.io/assets/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="VALTÈRNO espresso machine, a 3D render by KAKUU on a white background">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@kakuu_cg">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/bodoni.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="assets/fonts/cormorant.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css?v=14">
+</head>
+<body>
+<a class="skip" href="#works" data-i18n="skip">Skip to works</a>
+
+<header class="bar" id="top">
+  <a class="bar__brand" href="#top" aria-label="KAKUU — top">
+    <img src="assets/img/logo.svg" alt="" width="39" height="30">
+    <span>KAKUU</span>
+  </a>
+  <nav class="bar__nav" aria-label="Sections">
+    <a href="#works" data-i18n="nav.works">Works</a>
+    <a href="#commission" data-i18n="nav.commission">Commission</a>
+    <a href="#links" data-i18n="nav.links">Links</a>
+  </nav>
+  <div class="lang" role="group" aria-label="Language">
+    <button type="button" data-lang="en" aria-pressed="true">EN</button>
+    <span aria-hidden="true">/</span>
+    <button type="button" data-lang="ja" aria-pressed="false" lang="ja">JA</button>
+  </div>
+</header>
+
+<main>
+  <!-- トップ -->
+  <section class="hero" aria-labelledby="hero-title">
+    <p class="hero__wordmark" aria-hidden="true"><span class="wm"><span style="--k:0">K</span></span><span class="wm"><span style="--k:1">A</span></span><span class="wm"><span style="--k:2">K</span></span><span class="wm"><span style="--k:3">U</span></span><span class="wm"><span style="--k:4">U</span></span></p>
+    <div class="hero__head">
+      <p class="label reveal"><span data-i18n="hero.label">3D Product CG Studio</span><span class="label__sep"></span><span data-i18n="hero.place">Japan</span></p>
+      <h1 id="hero-title" class="hero__title reveal" data-i18n-html="hero.title">Products,<br>built part by part.</h1>
+      <div class="hero__intro reveal">
+        <p data-i18n="hero.intro">KAKUU is a 3D product CG studio from Japan. Every component is modeled on its own and assembled the way the real thing would be — for stills, e-commerce shots and assembly films.</p>
+        <p class="hero__ai" data-i18n="hero.ai">Product CG made with Blender × AI</p>
+      </div>
+      <ul class="social reveal" id="social" aria-label="Social"></ul>
+      <p class="hero__cta reveal"><a class="cta" href="#commission"><span data-i18n="hero.cta">Commission a render</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></p>
+    </div>
+
+    <figure class="hero__figure reveal">
+      <a href="#/work/halvenne" class="hero__imglink" aria-label="HALVENNE — open">
+        <img src="media/halvenne/01.webp" width="1800" height="1081" alt="HALVENNE skeleton watch with an open-worked dial, rendered on white" data-i18n-alt="hero.alt" fetchpriority="high">
+      </a>
+      <figcaption>
+        <a class="cap__name" href="#/work/halvenne">HALVENNE</a>
+        <span class="cap__meta" data-i18n="hero.caption">Skeleton watch · 265 parts</span>
+        <a class="cap__press" href="https://www.blendernation.com/2026/12/05/best-of-blender-artists-2026-49/" target="_blank" rel="noopener"><span class="press__dot" aria-hidden="true"></span><span data-i18n="press.text">Featured on BlenderNation — Best of Blender Artists 2026-49</span></a>
+      </figcaption>
+    </figure>
+  </section>
+
+  <!-- 作品 -->
+  <section class="works" id="works" aria-labelledby="works-title">
+    <div class="sec-head reveal">
+      <p class="label"><span data-i18n="works.label">Selected works</span><span class="label__sep"></span><span id="works-count"></span></p>
+      <h2 id="works-title" class="sec-title" data-i18n="works.title">Works</h2>
+      <p class="sec-note" data-i18n="works.note">All brands shown are fictional — KAKUU originals.</p>
+    </div>
+    <ol class="grid" id="grid"></ol>
+  </section>
+
+  <!-- 依頼 -->
+  <section class="commission" id="commission" aria-labelledby="commission-title">
+    <div class="sec-head reveal">
+      <p class="label" data-i18n="commission.label">Commissions</p>
+      <h2 id="commission-title" class="sec-title" data-i18n-html="commission.title">Your product,<br>rendered.</h2>
+      <p class="sec-lead" data-i18n="commission.lead">Product stills, white-background e-commerce shots and assembly animations. Choose the platform you prefer — or just email.</p>
+    </div>
+    <div class="howto reveal">
+      <div class="howto__col">
+        <h3 class="label" data-i18n="how.send.t">What to send</h3>
+        <p data-i18n="how.send">Photos from several angles, the key dimensions, colors and finish (matte, glossy, metal), and your logo or label files. CAD files help if you have them.</p>
+      </div>
+      <div class="howto__col">
+        <h3 class="label" data-i18n="how.steps.t">How it works</h3>
+        <ol class="steps">
+          <li><span class="steps__n">01</span><span data-i18n="how.s1">You send references.</span></li>
+          <li><span class="steps__n">02</span><span data-i18n="how.s2">A preview to check the shape and angles.</span></li>
+          <li><span class="steps__n">03</span><span data-i18n="how.s3">Final high-resolution images.</span></li>
+        </ol>
+        <p class="howto__note" data-i18n="how.note">Number of images, revisions and delivery time depend on each platform's listing.</p>
+      </div>
+    </div>
+    <ul class="rows rows--big reveal" id="commission-rows"></ul>
+    <p class="mail reveal"><span class="label" data-i18n="commission.mail">Or write to</span> <a id="mail" href="#commission" class="mail__link">kakuu.cg [at] gmail.com</a></p>
+  </section>
+
+  <!-- リンク集 -->
+  <section class="links" id="links" aria-labelledby="links-title">
+    <div class="sec-head reveal">
+      <p class="label" data-i18n="links.label">Elsewhere</p>
+      <h2 id="links-title" class="sec-title" data-i18n="links.title">Links</h2>
+    </div>
+    <div class="links__cols">
+      <div class="reveal">
+        <h3 class="rows__head label" data-i18n="links.follow">Follow</h3>
+        <ul class="rows" id="rows-follow"></ul>
+      </div>
+      <div class="reveal">
+        <h3 class="rows__head label" data-i18n="links.portfolio">Portfolio</h3>
+        <ul class="rows" id="rows-portfolio"></ul>
+      </div>
+      <div class="reveal">
+        <h3 class="rows__head label" data-i18n="links.work">Work with KAKUU</h3>
+        <ul class="rows" id="rows-work"></ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <img src="assets/img/logo.svg" alt="" width="52" height="40">
+  <p class="foot__name">KAKUU</p>
+  <p class="foot__line" data-i18n="foot.line">3D Product CG Studio — Japan</p>
+  <p class="foot__small"><span>&copy; 2026 KAKUU</span><a href="#top" data-i18n="foot.top">Back to top</a></p>
+</footer>
+
+<!-- 作品の詳しい画面 -->
+<div class="detail" id="detail" role="dialog" aria-modal="true" aria-labelledby="detail-title" hidden>
+  <div class="detail__bar">
+    <p class="label" id="detail-no"></p>
+    <div class="lang lang--detail" role="group" aria-label="Language">
+      <button type="button" data-lang="en" aria-pressed="true">EN</button>
+      <span aria-hidden="true">/</span>
+      <button type="button" data-lang="ja" aria-pressed="false" lang="ja">JA</button>
+    </div>
+    <button type="button" class="detail__close" id="detail-close"><span data-i18n="detail.close">Close</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+  </div>
+  <div class="detail__scroll" id="detail-scroll" tabindex="-1">
+    <article class="detail__body" id="detail-body"></article>
+  </div>
+</div>
+
+<noscript><p class="noscript">Please enable JavaScript to view the works. / 作品の表示には JavaScript が必要です。</p></noscript>
+
+<script src="works.js?v=14"></script>
+<script src="assets/js/main.js?v=14"></script>
+</body>
+</html>
