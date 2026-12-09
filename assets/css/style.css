@@ -504,3 +504,8 @@ html[lang="ja"] .hero__title, html[lang="ja"] .sec-title, html[lang="ja"] .d-hea
 @media (min-width: 700px) {
   .card:nth-child(n) { grid-column: span 6; margin-top: 0; }
 }
+
+/* 12/09 社長「改行位置の調整」：日本語は言葉の切れ目で折る・見出しは行の長さをそろえる・本文は最後の行に 1 語だけ残さない */
+html[lang="ja"] body { word-break: auto-phrase; line-break: strict; }
+h1, h2, h3, .hero__title, .sec-title, .d-headline, .card__type, .cap__meta, .cap__press, .row__name, .fcover__l { text-wrap: balance; }
+p, .hero__intro, .d-text, .sec-lead, .sec-note, li { text-wrap: pretty; }
