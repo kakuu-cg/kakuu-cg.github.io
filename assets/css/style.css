@@ -499,3 +499,8 @@ html[lang="ja"] .hero__title, html[lang="ja"] .sec-title, html[lang="ja"] .d-hea
 .fcover__play { background: rgba(14, 13, 16, .34); box-shadow: 0 6px 30px rgba(0, 0, 0, .25); }
 /* 三角の重心（x=12）を丸の真ん中に。右へずらしていた分を戻す */
 .fcover__play svg { margin-left: 0; }
+
+/* 12/09 社長「高さをそろえよう」：PC の作品一覧は 2 列で同じ大きさ・同じ高さに */
+@media (min-width: 700px) {
+  .card:nth-child(n) { grid-column: span 6; margin-top: 0; }
+}
